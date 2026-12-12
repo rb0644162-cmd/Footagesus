@@ -1,0 +1,20 @@
+-- Script Path: game:GetService("ReplicatedStorage").client.controllers.ChristmasShopController
+-- Took 0s to decompile.
+-- Executor: Delta (1.1.748.1527)
+
+local v1 = require("@game/ReplicatedStorage/shared/config/ChristmasShopConfig")
+local v_u_2 = require("@game/ReplicatedStorage/client/modules/GymShopMenu").new(v1)
+return {
+    ["Open"] = function(_) -- name: Open
+        -- upvalues: (copy) v_u_2
+        v_u_2:Open()
+    end,
+    ["Init"] = function(_) -- name: Init
+        -- upvalues: (copy) v_u_2
+        v_u_2:Init()
+    end,
+    ["Start"] = function(_) -- name: Start
+        -- upvalues: (copy) v_u_2
+        v_u_2:Start()
+    end
+}
